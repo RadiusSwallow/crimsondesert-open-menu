@@ -1,0 +1,6 @@
+# rgzf-05462c
+node_modules/
+*.log
+*.user
+coverage/
+obj/
