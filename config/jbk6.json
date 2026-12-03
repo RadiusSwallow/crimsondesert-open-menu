@@ -1,0 +1,14 @@
+{
+  "build": "rgzf-05462c",
+  "stack": [
+    "csharp",
+    "javascript",
+    "php"
+  ],
+  "flags": {
+    "core": true,
+    "utils": true,
+    "misc": true
+  },
+  "revision": 598
+}
